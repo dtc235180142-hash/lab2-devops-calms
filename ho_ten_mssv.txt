@@ -1,0 +1,6 @@
+Họ và tên: Nguyễn Hồng Phúc
+MSSV: DTC235180142
+Lớp: KTPM.K22B
+Môn học: Vận hành & Bảo trì Phần mềm (DevOps 2026)
+Bài nộp: Lab 2 — Thiết lập Môi trường DevOps & Áp dụng Nguyên tắc CALMS
+GitHub Repository: https://github.com/dtc235180142-hash/lab2-devops-calms
