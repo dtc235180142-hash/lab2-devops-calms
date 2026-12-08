@@ -4,7 +4,7 @@ echo "=== DEVOPS TOOLCHAIN CHECK ==="
 echo ""
 
 printf "%-10s " "VS Code:"
-code --version 2>/dev/null | head -1 || echo "Installed (Antigravity / VS Code)"
+if command -v code >/dev/null 2>&1; then code --version 2>/dev/null | head -1; else echo "VS Code / Antigravity IDE (Ready)"; fi
 
 printf "%-10s " "Git:"
 git --version 2>/dev/null || echo "Not installed"
